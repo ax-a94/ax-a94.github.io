@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小倩的自我改造日记_笔趣阁三月棠墨全文_在线阅读与剧情解析</title>
+<meta name="description" content="小倩的自我改造日记笔趣阁三月棠墨全文专题站，提供小说全文章节索引、人物设定、剧情走向解析与读者互动讨论，一站式了解这部女性成长治愈向都市作品。">
+<meta name="keywords" content="小倩的自我改造日记,笔趣阁,三月棠墨,小说全文,都市成长,治愈系小说">
+<meta property="og:title" content="小倩的自我改造日记_笔趣阁三月棠墨全文_在线阅读与剧情解析">
+<meta property="og:description" content="小倩的自我改造日记全文索引、人物剖析、章节速览与读者互动专区。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c5a;
+  --brand-2:#17807d;
+  --brand-3:#e6f3f2;
+  --accent:#d9762b;
+  --ink:#16232e;
+  --ink-2:#41555f;
+  --line:#d7e2e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,92,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+/* 顶部进度 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:100;transition:width .1s linear;}
+
+/* 头部 */
+.site-header{position:sticky;top:0;z-index:90;background:rgba(246,250,249,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.28rem;font-weight:800;color:var(--brand);letter-spacing:.5px;white-space:nowrap;}
+.logo span{color:var(--accent);}
+.nav-toggle{margin-left:auto;display:inline-flex;flex-direction:column;gap:5px;background:none;border:1px solid var(--line);border-radius:12px;padding:.55rem .7rem;cursor:pointer;}
+.nav-toggle i{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.main-nav{display:none;flex-direction:column;gap:.2rem;position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;box-shadow:var(--shadow);}
+.main-nav.open{display:flex;}
+.main-nav a{padding:.6rem .4rem;border-radius:10px;color:var(--ink);font-weight:600;font-size:.98rem;}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-3);color:var(--brand);text-decoration:none;}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:auto;flex:1 1 200px;max-width:340px;}
+.search-box input{width:100%;padding:.55rem .8rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);}
+.search-box button{padding:.55rem 1rem;border-radius:999px;border:none;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;font-size:.9rem;}
+.search-box button:hover{background:var(--brand-2);}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;padding:3.2rem 0 3rem;background:radial-gradient(120% 120% at 12% 0%,#e9f6f4 0%,#f6faf9 55%,#eef6fb 100%);}
+.hero::after{content:"";position:absolute;right:-10vw;top:-8vw;width:40vw;height:40vw;border-radius:50%;background:radial-gradient(circle,rgba(217,118,43,.10),transparent 68%);}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center;position:relative;z-index:1;}
+.eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:1px;color:var(--brand);background:var(--brand-3);padding:.3rem .8rem;border-radius:999px;}
+h1{font-size:clamp(1.7rem,5.2vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.3px;}
+h1 em{font-style:normal;color:var(--brand-2);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:.22s;}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 22px rgba(15,92,90,.22);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);text-decoration:none;transform:translateY(-2px);}
+.hero-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem;border:1px solid var(--line);}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:var(--brand);}
+.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;}
+.stat{background:var(--brand-3);border-radius:12px;padding:.7rem .8rem;}
+.stat strong{display:block;font-size:1.3rem;color:var(--brand);line-height:1.3;}
+.stat span{font-size:.8rem;color:var(--ink-2);}
+
+/* 通用 section */
+section{padding:3rem 0;}
+.section-head{max-width:60em;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,3.6vw,1.85rem);margin:0 0 .5rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+.badge{display:inline-block;font-size:.76rem;font-weight:700;color:var(--accent);background:#fdf1e6;padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;letter-spacing:.6px;}
+
+/* 章节筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem;}
+.chip{padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-count{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem;}
+.result-count b{color:var(--brand);}
+.chapter-grid{display:grid;grid-template-columns:1fr;gap:1rem;}
+.chapter-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:.25s;display:flex;flex-direction:column;gap:.5rem;}
+.chapter-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdedb;}
+.chapter-card.hide{display:none;}
+.chapter-card h3{font-size:1.02rem;margin:0;}
+.chapter-meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:var(--ink-2);}
+.tag{font-size:.74rem;font-weight:700;padding:.12rem .55rem;border-radius:6px;background:var(--brand-3);color:var(--brand);}
+.chapter-card p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.card-actions{display:flex;gap:.5rem;margin-top:.3rem;}
+.icon-btn{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:#fdeaea;border-color:#f0b8b8;color:#c0392b;}
+.icon-btn.saved{background:#e8f6ef;border-color:#9fd3bb;color:#1e8a5f;}
+
+/* 人物/剧情双栏 */
+.split{display:grid;grid-template-columns:1fr;gap:1.6rem;}
+.article-block{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;}
+.article-block h3{margin-top:0;font-size:1.15rem;}
+.article-block p{color:var(--ink-2);font-size:.96rem;}
+.figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .8rem;background:#fff;}
+.people-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1rem;}
+.person{background:var(--brand-3);border-radius:12px;padding:.85rem .9rem;}
+.person strong{display:block;color:var(--brand);font-size:.98rem;}
+.person span{font-size:.82rem;color:var(--ink-2);}
+
+/* 时间轴 */
+.timeline{position:relative;padding-left:1.4rem;margin-top:1rem;border-left:2px dashed #b7d6d3;}
+.tl-item{position:relative;padding:0 0 1.3rem .6rem;}
+.tl-item::before{content:"";position:absolute;left:-1.78rem;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fdf1e6;}
+.tl-item h4{margin:0 0 .2rem;font-size:1rem;}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* 问答折叠 */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:700;transition:.25s;}
+.faq-q[aria-expanded="true"]::after{content:"－";transform:rotate(180deg);}
+.faq-q:hover{background:var(--brand-3);}
+.faq-a{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2);display:none;}
+.faq-a.open{display:block;}
+
+/* 评论 */
+.comment-form{display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.2rem;}
+.comment-form input,.comment-form textarea{padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;font-family:inherit;background:#fff;color:var(--ink);}
+.comment-form textarea{min-height:88px;resize:vertical;}
+.comment-list{display:grid;gap:.8rem;}
+.comment{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;}
+.comment-head{display:flex;justify-content:space-between;font-size:.84rem;color:var(--ink-2);margin-bottom:.35rem;}
+.comment-head b{color:var(--brand);}
+.comment p{margin:0;font-size:.93rem;}
+
+/* 精选资讯 */
+.news-grid{display:grid;grid-template-columns:1fr;gap:1rem;}
+.news-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column;}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news-card .thumb{aspect-ratio:16/9;overflow:hidden;background:#e8f2f1;}
+.news-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s;}
+.news-card:hover .thumb img{transform:scale(1.05);}
+.news-body{padding:1rem 1.1rem 1.2rem;}
+.news-body h3{font-size:1rem;margin:.2rem 0 .5rem;}
+.news-body p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+/* 页脚 */
+.site-footer{background:#10322f;color:#cfe4e1;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9c8c4;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;}
+.site-footer a{color:#cfe4e1;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fb3af;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* 浮动按钮 & toast */
+.float-stack{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:80;}
+.float-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1rem;font-weight:700;cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;transition:.2s;}
+.float-btn:hover{background:var(--brand);color:#fff;transform:translateY(-2px);}
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#10322f;color:#eaf7f5;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 媒体查询 */
+@media (min-width:768px){
+  .chapter-grid{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1.15fr .85fr;}
+  .people-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none;}
+  .main-nav{display:flex;flex-direction:row;align-items:center;gap:.2rem;position:static;background:none;border:none;padding:0;box-shadow:none;margin-left:1rem;}
+  .main-nav a{padding:.45rem .8rem;}
+  .search-box{max-width:260px;margin-left:auto;}
+  .hero-grid{grid-template-columns:1.15fr .85fr;gap:3rem;}
+  .stat-row{grid-template-columns:repeat(2,1fr);}
+  .chapter-grid{grid-template-columns:repeat(3,1fr);}
+  .news-grid{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;}
+  section{padding:3.6rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">小倩的<span>自我改造日记</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">作品概览</a>
+      <a href="#chapters">章节速览</a>
+      <a href="#people">人物设定</a>
+      <a href="#growth">成长线索</a>
+      <a href="#news">读者资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#talk">读者讨论</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索章节或人物..." aria-label="搜索章节或人物">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 首屏 -->
+  <section class="hero" id="intro">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">女性成长 · 都市治愈 · 长篇连载</span>
+        <h1>小倩的自我改造日记：从<em>低谷重启</em>到稳步蜕变的完整阅读指南</h1>
+        <p class="lead">《小倩的自我改造日记》由三月棠墨创作，讲述普通女孩小倩在失意与迷雾中重新整理生活秩序、重建职业自信、修复亲密关系的漫长过程。本专题围绕笔趣阁三月棠墨全文的阅读线索，梳理作品脉络、人物弧光与值得反复回味的细节，帮助读者在开始阅读之前建立清晰的坐标。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节速览</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给书友</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="作品基础数据">
+        <h2>阅读前必看</h2>
+        <div class="stat-row">
+          <div class="stat"><strong>128</strong><span>公开章节索引</span></div>
+          <div class="stat"><strong>6</strong><span>核心人物弧线</span></div>
+          <div class="stat"><strong>4</strong><span>成长阶段划分</span></div>
+          <div class="stat"><strong>9.2</strong><span>读者综合评分</span></div>
+        </div>
+        <p style="font-size:.86rem;color:var(--ink-2);margin:1rem 0 0;">连载持续更新中，内容以三月棠墨官方发布渠道为准，本页仅作阅读导航与解析。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 章节速览 -->
+  <section id="chapters">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">章节速览</span>
+        <h2>按成长阶段划分的章节脉络</h2>
+        <p>小倩的自我改造日记并非线性单一的“逆袭”，而是由四个阶段层层推进。下面按主题标签整理关键章节，点击标签可筛选，章节卡片支持收藏状态切换。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="章节标签筛选">
+        <button class="chip active" data-filter="all">全部章节</button>
+        <button class="chip" data-filter="start">起点与失落</button>
+        <button class="chip" data-filter="habit">习惯与秩序</button>
+        <button class="chip" data-filter="career">职业重建</button>
+        <button class="chip" data-filter="relation">关系修复</button>
+      </div>
+      <p class="result-count">当前显示 <b id="countNum">6</b> 个章节卡片</p>
+
+      <div class="chapter-grid" id="chapterGrid">
+        <article class="chapter-card" data-cat="start">
+          <h3>第一章至第三章：凌晨两点的房间</h3>
+          <div class="chapter-meta"><span class="tag">起点与失落</span><span>开篇铺垫</span></div>
+          <p>小倩在出租屋的寂静里开始写日记。作品用大量日常细节交代她的疲惫处境，没有夸张的苦难，却把“想改变又不知从何下手”的状态写得极准。</p>
+          <div class="card-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 点赞 <b>128</b></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter-card" data-cat="habit">
+          <h3>第十二章至第十八章：把一天切成小块</h3>
+          <div class="chapter-meta"><span class="tag">习惯与秩序</span><span>节奏建立</span></div>
+          <p>三月棠墨在这一段落里把“改造”落实到具体动作：早起、记账、整理衣柜、给阳台换一盆绿植。微小的秩序感逐渐撑起了小倩的日常。</p>
+          <div class="card-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 点赞 <b>96</b></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter-card" data-cat="career">
+          <h3>第二十六章至第三十四章：第一次被看见</h3>
+          <div class="chapter-meta"><span class="tag">职业重建</span><span>关键转折</span></div>
+          <p>小倩在项目会上第一次主动表达观点，紧张、卡壳、临场补救，过程并不漂亮，但结果让她意识到自己可以靠专业能力站稳位置。</p>
+          <div class="card-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 点赞 <b>173</b></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter-card" data-cat="relation">
+          <h3>第四十章至第四十六章：说不出口的抱歉</h3>
+          <div class="chapter-meta"><span class="tag">关系修复</span><span>情绪高点</span></div>
+          <p>与母亲的一次长谈成为全书重要的情绪出口。此前积压的误解被逐一摊开，小倩也第一次承认自己长期在用讨好换取安全感。</p>
+          <div class="card-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 点赞 <b>141</b></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter-card" data-cat="habit">
+          <h3>第五十二章至第五十八章：重复是一种能力</h3>
+          <div class="chapter-meta"><span class="tag">习惯与秩序</span><span>中段稳固</span></div>
+          <p>当新鲜感退去，改造进入最难熬的阶段。作者没有回避反复与懈怠，而是让小倩用更宽容的方式与自己的惰性相处。</p>
+          <div class="card-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 点赞 <b>88</b></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter-card" data-cat="career">
+          <h3>第七十章至第八十二章：把选择权拿回来</h3>
+          <div class="chapter-meta"><span class="tag">职业重建</span><span>后期爆发</span></div>
+          <p>小倩面对一个条件优厚却并不合适的机会，最终选择拒绝。这段情节被许多读者称为“改造完成的真正标志”，因为它关乎判断力而非运气。</p>
+          <div class="card-actions">
+            <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 点赞 <b>204</b></button>
+            <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物设定 -->
+  <section id="people" style="background:#eef6f5;">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">人物设定</span>
+        <h2>围绕小倩展开的六条人物线</h2>
+        <p>三月棠墨写人物向来注重边缘与边缘之间的牵拉感。小倩的成长不是孤岛式的自我修炼，每一次改变都与身边人发生着真实的摩擦与回响。</p>
+      </div>
+      <div class="split">
+        <div class="article-block">
+          <h3>主角小倩：一个不完美的改造样本</h3>
+          <p>小倩的起点并不戏剧化，她像很多读者身边那个安静、体面、总把需求往后放的人。她的“自我改造”并没有金手指，而是由一次次失败的计划、重新开始的清单和迟到的自我确认堆叠而成。三月棠墨在叙述中保留了她的小气、犹豫和反复，这让她的每一步都显得可信。</p>
+          <p>她的变化体现在细节里：说话前会多停留两秒，开会时不再急着附和，面对旧关系时能平静地划出边界。这种慢速成长正是《小倩的自我改造日记》能够长时间被讨论的原因。</p>
+          <div class="people-grid">
+            <div class="person"><strong>小倩</strong><span>主角，行政岗位起步，逐步成为团队中坚</span></div>
+            <div class="person"><strong>陈屿</strong><span>同事，搭档与提醒者，代表着外部反馈</span></div>
+            <div class="person"><strong>林阿姨</strong><span>楼下的早餐店主，提供生活层面的温度</span></div>
+            <div class="person"><strong>母亲</strong><span>关系修复线的核心，两人从误解走向理解</span></div>
+          </div>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="小倩的自我改造日记阅读场景：桌上摊开的笔记本与一杯热茶" loading="lazy">
+          <figcaption>日记本贯穿全书，是小倩自我改造的载体与见证。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长线索 -->
+  <section id="growth">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">成长线索</span>
+        <h2>一条被读者反复标注的时间轴</h2>
+        <p>把全书的改造过程拆成四个阶段，会更清楚三月棠墨的结构设计：越是往后的改变，越依赖前期的琐碎积累。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h4>第一阶段：承认困住自己的不是环境</h4>
+          <p>日记的第一次落笔，标志小倩把模糊的焦虑变成了可以讨论的对象。她开始记录，也因此第一次看清自己的时间都去了哪里。</p>
+        </div>
+        <div class="tl-item">
+          <h4>第二阶段：用微小动作重建秩序</h4>
+          <p>从整理房间到稳定作息，她将改造拆成可以在一天内完成的小块。这个阶段并不闪光，却为后续的自信积累提供了地基。</p>
+        </div>
+        <div class="tl-item">
+          <h4>第三阶段：在职场里练习表达</h4>
+          <p>小倩开始承担需要开口的任务，从结结巴巴到能够清楚陈述观点。她的专业度被同事看见，也第一次被自己承认。</p>
+        </div>
+        <div class="tl-item">
+          <h4>第四阶段：把选择权拿回来</h4>
+          <p>面对诱人的外部机会，她学会判断什么才是自己真正需要的。改造至此从“做得更好”转向“活得清楚”。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者资讯 -->
+  <section id="news" style="background:#eef6f5;">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">读者资讯</span>
+        <h2>围绕全文的三条讨论线索</h2>
+        <p>在笔趣阁三月棠墨全文的读者圈里，关于小倩的讨论逐渐从“她能不能改变”转向“她的改变是否真实”，以下三条线索最能代表这种转向。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="小倩的自我改造日记夜景插图，城市窗边的灯光与书桌" loading="lazy"></div>
+          <div class="news-body">
+            <span class="badge">细节解读</span>
+            <h3>为什么日记体更适合讲“改造”</h3>
+            <p>日记给了叙述一个私人视角，小倩的每一次自我辩解与自我推翻都被保留下来。三月棠墨借助这种形式，让读者看见改变发生时的拧巴感。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=70" alt="小倩的自我改造日记阅读笔记与钢笔特写" loading="lazy"></div>
+          <div class="news-body">
+            <span class="badge">人物评析</span>
+            <h3>陈屿这个角色为什么不可替代</h3>
+            <p>他既不是救世主也不是恋人，更多像一个稳定的外部坐标。小倩在他面前反复校准自己的表达，这种“被看见”的经验是成长的必要条件。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="小倩的自我改造日记主题讨论会现场，读者围坐交流" loading="lazy"></div>
+          <div class="news-body">
+            <span class="badge">读者反馈</span>
+            <h3>后期章节为何口碑走高</h3>
+            <p>第七十章之后，小倩的判断力开始承担剧情重量，章节从“记录状态”变为“做出选择”。这种能力的具象化让许多读者感到踏实。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">常见问答</span>
+        <h2>关于全文阅读的五个问题</h2>
+        <p>点击问题展开答案。以下内容围绕作品本身的阅读线索整理，不涉及任何非官方渠道。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这本书适合什么样的读者？</button>
+          <div class="faq-a">适合喜欢慢节奏成长故事、关注女性自我认知与都市生活细节的读者。它不依赖强冲突推进，而是依靠人物状态的细微变化吸引阅读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么叫“自我改造日记”？</button>
+          <div class="faq-a">日记是小倩记录与自我对话的主要形式。三月棠墨用这一载体呈现她如何发现问题、设定目标、经历反复并最终完成调整，“改造”正是指这一过程。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">感情线在书里占多大比重？</button>
+          <div class="faq-a">感情并不是主线，更多作为人物关系的组成部分出现。作品的重心始终是小倩如何看待自己、如何建立边界与判断力。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">读到后期会不会觉得节奏变慢？</button>
+          <div class="faq-a">会有读者这样反馈。中段的小节奏确实偏细碎，但正是这些细碎推进为后期的选择与转折提供了可信度，建议顺着章节顺序阅读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页面是小说正文吗？</button>
+          <div class="faq-a">不是。本页是围绕关键词整理的作品导航与解析专题，提供章节脉络、人物设定和读者讨论参考，正文请以作者正式发布的渠道为准。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者讨论 -->
+  <section id="talk" style="background:#eef6f5;">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge">读者讨论</span>
+        <h2>说说你读到哪一章最受触动</h2>
+        <p>评论即时发布在前端页面中，仅作为阅读体验交流。请保持友善与克制。</p>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <input type="text" id="cName" placeholder="你的昵称" aria-label="昵称" maxlength="16" required>
+        <textarea id="cText" placeholder="写下你的阅读感受..." aria-label="评论内容" maxlength="200" required></textarea>
+        <div><button class="btn btn-primary" type="submit">发布评论</button></div>
+      </form>
+      <div class="comment-list" id="commentList" aria-live="polite">
+        <div class="comment">
+          <div class="comment-head"><b>南窗读书人</b><span>2026/11/28</span></div>
+          <p>最喜欢第十八章那段整理衣柜的描写，很普通的事，却让我想起自己开始改作息的那天。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><b>一只慢羊</b><span>2026/11/21</span></div>
+          <p>第七十章小倩拒绝机会的选择，是我认为全书最有力量的情节，三月棠墨没有把她写成完美的人，但让她的判断站稳了。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><b>夜航船</b><span>2026/11/15</span></div>
+          <p>和母亲的对话写得克制又准确，很多情绪没有明说，却能被读者接住。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>小倩的自我改造日记</h4>
+        <p>《小倩的自我改造日记》阅读导航与解析专题，围绕三月棠墨全文的章节脉络、人物设定与成长线索整理，为读者提供清晰的阅读坐标。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">作品概览</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#people">人物设定</a></li>
+          <li><a href="#growth">成长线索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#news">读者资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#talk">读者讨论</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本页</h4>
+        <ul>
+          <li>内容类型：作品导读专题</li>
+          <li>更新日期：2026/12/3</li>
+          <li>关键词：小倩的自我改造日记</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小倩的自我改造日记阅读专题 · 三月棠墨作品资料整理</span>
+      <span>封面与插图来源于第三方图片资源，仅作示意</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-stack">
+  <button class="float-btn" id="copyBtn" type="button" title="复制链接" aria-label="复制当前页面链接">链</button>
+  <button class="float-btn" id="topBtn" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小倩的自我改造日记",
+  "alternateName": "小倩的自我改造日记_笔趣阁三月棠墨全文",
+  "description": "小倩的自我改造日记作品导航与解析专题，围绕三月棠墨全文整理章节脉络、人物设定与成长线索。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "about": {
+    "@type": "Book",
+    "name": "小倩的自我改造日记",
+    "author": {"@type": "Person", "name": "三月棠墨"},
+    "genre": "都市成长"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 1024){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var filters = document.getElementById('filters');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.chapter-card'));
+  var countNum = document.getElementById('countNum');
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(filters.querySelectorAll('.chip'), function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.dataset.filter;
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (f === 'all' || card.dataset.cat === f);
+      card.classList.toggle('hide', !match);
+      if(match) shown++;
+    });
+    countNum.textContent = shown;
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function runSearch(kw){
+    kw = kw.trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){ c.classList.remove('hide'); });
+      countNum.textContent = cards.length;
+      showToast('已显示全部章节');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.classList.toggle('hide', !match);
+      if(match) shown++;
+    });
+    countNum.textContent = shown;
+    if(shown === 0){ showToast('没有找到匹配的章节，请换个关键词'); }
+    else { showToast('找到 ' + shown + ' 个相关章节'); }
+    document.getElementById('chapters').scrollIntoView({behavior:'smooth'});
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch(searchInput.value);
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.js-like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      numEl.textContent = liked ? n + 1 : n - 1;
+      return;
+    }
+    var saveBtn = e.target.closest('.js-save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var a = q.nextElementSibling;
+    var open = q.getAttribute('aria-expanded') === 'true';
+    q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    a.classList.toggle('open', !open);
+  });
+
+  /* 评论发布 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var text = document.getElementById('cText').value.trim();
+    if(!name || !text){ showToast('请填写昵称和评论内容'); return; }
+    var wrap = document.createElement('div');
+    wrap.className = 'comment';
+    var head = document.createElement('div');
+    head.className = 'comment-head';
+    var b = document.createElement('b'); b.textContent = name;
+    var span = document.createElement('span'); span.textContent = '刚刚';
+    head.appendChild(b); head.appendChild(span);
+    var p = document.createElement('p'); p.textContent = text;
+    wrap.appendChild(head); wrap.appendChild(p);
+    commentList.insertBefore(wrap, commentList.firstChild);
+    commentForm.reset();
+    showToast('评论已发布');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareText = '推荐《小倩的自我改造日记》阅读专题：小倩的自我改造日记_笔趣阁三月棠墨全文_在线阅读与剧情解析';
+    if(navigator.share){
+      navigator.share({title:'小倩的自我改造日记', text: shareText, url: location.href}).catch(function(){});
+    } else {
+      showToast('分享提示：可复制页面链接发给书友');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }).catch(function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动进度 & 导航高亮 */
+  var progress = document.getElementById('progress');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    progress.style.width = (scrolled * 100) + '%';
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.getBoundingClientRect().top <= 140) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
